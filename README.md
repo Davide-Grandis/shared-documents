@@ -39,13 +39,5 @@ You can also manage objects from the Cloudflare dashboard (R2 > bucket > Objects
 
 ## Optional
 
-- **Logo:** put `logo.svg` (or `logo.png`) in `public/` and redeploy.
 - **Restrict access:** in Zero Trust > Access > Applications, add a self-hosted application for the Worker's hostname with the policy you want. The app itself needs no changes.
 - **Custom domain:** add it under the Worker's Settings > Domains & Routes.
-
-## Local development
-
-```
-npx wrangler dev
-```
-Local dev uses a local R2 simulation; add test files with `wrangler r2 object put ... --local`.
